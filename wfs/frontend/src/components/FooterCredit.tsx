@@ -97,11 +97,11 @@ export default function FooterCredit() {
               <div className="absolute inset-0 rounded-full blur-2xl bg-gradient-to-r from-orange-500 to-violet-600 opacity-60 animate-pulse scale-110" />
 
               {/* Avatar Ring */}
-              <div className="relative p-[3px] rounded-full bg-gradient-to-r from-orange-500 via-red-500 to-violet-600">
+              <div className="relative p-[2px] rounded-full bg-gradient-to-r from-orange-500 via-red-500 to-violet-600">
                 <img
                   src="https://github.com/PiyushLadukar.png"
                   alt="Piyush"
-                  className="w-20 h-20 rounded-full object-cover border-4 border-[#0f172a]"
+                  className="w-40 h-25 rounded-full object-cover border-4 border-[#0f172a]"
                 />
               </div>
 
