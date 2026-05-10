@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: krishidrishti-api
+    env: python
+    region: singapore
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --workers 2 --timeout 120
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: FLASK_ENV
+        value: production
+      - key: FRONTEND_URL
+        value: https://krishidrishti.vercel.app
+      - key: PORT
+        value: 10000
+    healthCheckPath: /api/health

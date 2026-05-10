@@ -1,0 +1,26 @@
+{
+  "states": [
+    {"state": "Maharashtra", "suicides_2022": 2942, "suicides_2021": 3474, "farmers_total": 1450000, "rate_per_lakh": 20.3, "avg_debt": 174000, "irrigation_pct": 39, "avg_rainfall": 1180},
+    {"state": "Madhya Pradesh", "suicides_2022": 1456, "suicides_2021": 1623, "farmers_total": 2100000, "rate_per_lakh": 6.9, "avg_debt": 98000, "irrigation_pct": 44, "avg_rainfall": 1080},
+    {"state": "Karnataka", "suicides_2022": 1213, "suicides_2021": 1345, "farmers_total": 1800000, "rate_per_lakh": 6.7, "avg_debt": 112000, "irrigation_pct": 32, "avg_rainfall": 1040},
+    {"state": "Andhra Pradesh", "suicides_2022": 897, "suicides_2021": 1023, "farmers_total": 1650000, "rate_per_lakh": 5.4, "avg_debt": 89000, "irrigation_pct": 45, "avg_rainfall": 930},
+    {"state": "Telangana", "suicides_2022": 789, "suicides_2021": 845, "farmers_total": 1200000, "rate_per_lakh": 6.6, "avg_debt": 104000, "irrigation_pct": 41, "avg_rainfall": 940},
+    {"state": "Chhattisgarh", "suicides_2022": 567, "suicides_2021": 612, "farmers_total": 890000, "rate_per_lakh": 6.4, "avg_debt": 72000, "irrigation_pct": 38, "avg_rainfall": 1290},
+    {"state": "Tamil Nadu", "suicides_2022": 456, "suicides_2021": 512, "farmers_total": 1450000, "rate_per_lakh": 3.1, "avg_debt": 134000, "irrigation_pct": 55, "avg_rainfall": 940},
+    {"state": "Gujarat", "suicides_2022": 289, "suicides_2021": 312, "farmers_total": 980000, "rate_per_lakh": 2.9, "avg_debt": 87000, "irrigation_pct": 62, "avg_rainfall": 820},
+    {"state": "Rajasthan", "suicides_2022": 245, "suicides_2021": 278, "farmers_total": 1780000, "rate_per_lakh": 1.4, "avg_debt": 76000, "irrigation_pct": 41, "avg_rainfall": 530},
+    {"state": "Uttar Pradesh", "suicides_2022": 367, "suicides_2021": 398, "farmers_total": 3200000, "rate_per_lakh": 1.1, "avg_debt": 68000, "irrigation_pct": 73, "avg_rainfall": 890},
+    {"state": "Punjab", "suicides_2022": 198, "suicides_2021": 215, "farmers_total": 450000, "rate_per_lakh": 4.4, "avg_debt": 198000, "irrigation_pct": 98, "avg_rainfall": 710},
+    {"state": "Haryana", "suicides_2022": 145, "suicides_2021": 167, "farmers_total": 560000, "rate_per_lakh": 2.6, "avg_debt": 134000, "irrigation_pct": 87, "avg_rainfall": 615},
+    {"state": "Bihar", "suicides_2022": 189, "suicides_2021": 201, "farmers_total": 1890000, "rate_per_lakh": 1.0, "avg_debt": 52000, "irrigation_pct": 56, "avg_rainfall": 1140},
+    {"state": "West Bengal", "suicides_2022": 156, "suicides_2021": 178, "farmers_total": 1450000, "rate_per_lakh": 1.1, "avg_debt": 61000, "irrigation_pct": 68, "avg_rainfall": 1640},
+    {"state": "Kerala", "suicides_2022": 223, "suicides_2021": 256, "farmers_total": 580000, "rate_per_lakh": 3.8, "avg_debt": 89000, "irrigation_pct": 18, "avg_rainfall": 3010}
+  ],
+  "national_stats": {
+    "total_2022": 10890,
+    "maharashtra_share_pct": 27.0,
+    "five_year_avg": 11234,
+    "highest_year": 2015,
+    "highest_count": 12602
+  }
+}

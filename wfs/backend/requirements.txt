@@ -1,0 +1,15 @@
+flask==3.0.3
+flask-cors==4.0.1
+python-dotenv==1.0.1
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.5.1
+nltk==3.8.1
+wordcloud==1.9.3
+matplotlib==3.9.1
+seaborn==0.13.2
+plotly==5.22.0
+gunicorn==22.0.0
+requests==2.32.3
+scipy==1.13.1
+anthropic==0.30.0

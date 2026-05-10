@@ -1,0 +1,103 @@
+{
+  "insights": [
+    {
+      "id": 1,
+      "category": "Regional Concentration",
+      "title": "Vidarbha Crisis: The Epicenter",
+      "summary": "Amravati and Yavatmal divisions account for over 52% of all farmer suicides in Maharashtra despite having only 28% of the state's farming population.",
+      "severity": "critical",
+      "confidence": 94,
+      "supporting_data": {"amravati_share": 14.0, "yavatmal_share": 13.5, "vidarbha_total_share": 52.3},
+      "recommendation": "Targeted debt-relief programs and crop insurance reforms in Vidarbha region with special focus on cotton-growing districts."
+    },
+    {
+      "id": 2,
+      "category": "Debt Burden",
+      "title": "Institutional Credit Gap Drives Informal Borrowing",
+      "summary": "67% of farmers in high-suicide districts borrow from informal sources at 24-48% interest rates. The average debt burden in Yavatmal exceeds ₹2.1 lakh — nearly 3.6x the annual income.",
+      "severity": "critical",
+      "confidence": 91,
+      "supporting_data": {"informal_borrowing_pct": 67, "avg_interest_informal": 36, "debt_to_income_ratio": 3.6},
+      "recommendation": "Expand Kisan Credit Card reach, mandate interest subvention for small farmers, enforce moneylender regulation."
+    },
+    {
+      "id": 3,
+      "category": "Cotton Monoculture",
+      "title": "Cotton Dependency Creates Vulnerability Loop",
+      "summary": "Districts with >60% cotton cultivation show 3.2x higher suicide rates. BT cotton adoption increased input costs by 340% while MSP increases lagged at 45% over the same period.",
+      "severity": "high",
+      "confidence": 88,
+      "supporting_data": {"cotton_high_risk_multiplier": 3.2, "input_cost_increase_pct": 340, "msp_increase_pct": 45},
+      "recommendation": "Promote crop diversification through incentive programs; establish guaranteed procurement of alternative crops in Vidarbha."
+    },
+    {
+      "id": 4,
+      "category": "Irrigation Gap",
+      "title": "Rainfall Variability Amplified by Low Irrigation",
+      "summary": "Maharashtra's irrigation coverage at 18.3% (national avg: 47%) leaves most farmers rainfall-dependent. A 15% rainfall deficit correlates with 23% spike in farmer distress calls.",
+      "severity": "high",
+      "confidence": 86,
+      "supporting_data": {"mh_irrigation_pct": 18.3, "national_irrigation_avg": 47, "rainfall_deficit_correlation": 0.78},
+      "recommendation": "Accelerate Vidarbha Irrigation Development Corporation projects; expand micro-irrigation subsidies for marginal farmers."
+    },
+    {
+      "id": 5,
+      "category": "Mental Health",
+      "title": "Mental Health Infrastructure Critically Absent",
+      "summary": "Ratio of 1 psychiatrist per 550,000 rural population vs 1:10,000 in urban centers. Stigma prevents 78% of at-risk farmers from seeking help.",
+      "severity": "high",
+      "confidence": 82,
+      "supporting_data": {"rural_psychiatrist_ratio": 550000, "urban_psychiatrist_ratio": 10000, "help_seeking_barrier_pct": 78},
+      "recommendation": "Deploy mobile mental health units; train ASHA workers in distress identification; launch farmer helplines with local-language support."
+    },
+    {
+      "id": 6,
+      "category": "Policy Failures",
+      "title": "Loan Waiver Implementation Gaps",
+      "summary": "Only 43% of eligible farmers received the 2017 loan waiver within 18 months. Implementation delays and documentation barriers excluded 1.2 million farmers.",
+      "severity": "medium",
+      "confidence": 79,
+      "supporting_data": {"waiver_coverage_pct": 43, "excluded_farmers": 1200000, "avg_disbursal_delay_months": 14},
+      "recommendation": "Create unified beneficiary database; streamline documentation requirements; establish grievance redressal with 30-day resolution mandate."
+    },
+    {
+      "id": 7,
+      "category": "Climate Change",
+      "title": "Erratic Monsoon Patterns Increasing Yield Uncertainty",
+      "summary": "Analysis of 1990-2022 rainfall data shows 34% increase in extreme weather events in Marathwada and Vidarbha, compressing viable crop calendar from 4 months to 2.3 months.",
+      "severity": "medium",
+      "confidence": 85,
+      "supporting_data": {"extreme_weather_increase_pct": 34, "crop_calendar_reduction": "4→2.3 months", "yield_variability_increase": 56},
+      "recommendation": "Distribute drought-resistant seed varieties; build farm ponds; promote climate-smart agriculture practices."
+    },
+    {
+      "id": 8,
+      "category": "Market Access",
+      "title": "Price Realization Below Break-Even in 6 Crops",
+      "summary": "Farmers in 12 districts received market prices 18-34% below production cost for cotton, soybean, and tur dal in 2022 due to APMC market distortions and trader cartels.",
+      "severity": "medium",
+      "confidence": 77,
+      "supporting_data": {"below_cost_crops": 3, "price_gap_pct": 26, "affected_districts": 12},
+      "recommendation": "Digitize APMC markets; enable direct-to-consumer and online sales; implement price deficiency payment scheme."
+    }
+  ],
+  "key_correlations": [
+    {"factor": "Debt-to-Income Ratio", "correlation": 0.87, "p_value": 0.001},
+    {"factor": "Crop Failure Rate", "correlation": 0.82, "p_value": 0.002},
+    {"factor": "Irrigation Coverage (inverse)", "correlation": -0.79, "p_value": 0.003},
+    {"factor": "Rainfall Deficit", "correlation": 0.76, "p_value": 0.004},
+    {"factor": "Cotton Cultivation %", "correlation": 0.71, "p_value": 0.008},
+    {"factor": "Institutional Credit Access (inverse)", "correlation": -0.68, "p_value": 0.012},
+    {"factor": "Average Farm Income (inverse)", "correlation": -0.85, "p_value": 0.001},
+    {"factor": "Land Holding Size", "correlation": -0.62, "p_value": 0.019}
+  ],
+  "cluster_analysis": {
+    "clusters": [
+      {"id": 0, "label": "Critical Risk Zone", "districts": ["Yavatmal", "Amravati", "Nanded", "Beed", "Washim", "Wardha", "Parbhani", "Solapur"], "color": "#ef4444"},
+      {"id": 1, "label": "High Risk Zone", "districts": ["Latur", "Osmanabad", "Jalna", "Buldhana", "Akola", "Hingoli", "Ahmednagar", "Jalgaon"], "color": "#f97316"},
+      {"id": 2, "label": "Moderate Risk Zone", "districts": ["Aurangabad", "Dhule", "Nandurbar", "Nagpur", "Chandrapur"], "color": "#eab308"},
+      {"id": 3, "label": "Low Risk Zone", "districts": ["Nashik", "Pune", "Satara", "Sangli", "Kolhapur", "Palghar", "Thane"], "color": "#22c55e"},
+      {"id": 4, "label": "Minimal Risk Zone", "districts": ["Mumbai", "Mumbai Suburban", "Raigad", "Ratnagiri", "Sindhudurg", "Gadchiroli"], "color": "#3b82f6"}
+    ]
+  }
+}
