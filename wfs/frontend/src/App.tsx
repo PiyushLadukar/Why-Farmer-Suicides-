@@ -3,7 +3,6 @@ import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import Home from './pages/Home'
 import Dashboard from './pages/Dashboard'
-import Insights from './pages/Insights'
 import Explorer from './pages/Explorer'
 import Citations from './pages/Citations'
 import NotFound from './pages/NotFound'
@@ -17,7 +16,6 @@ export default function App() {
           <Routes>
             <Route path="/"          element={<Home />} />
             <Route path="/dashboard" element={<Dashboard />} />
-            <Route path="/insights"  element={<Insights />} />
             <Route path="/explorer"  element={<Explorer />} />
             <Route path="/citations" element={<Citations />} />
             <Route path="*"          element={<NotFound />} />

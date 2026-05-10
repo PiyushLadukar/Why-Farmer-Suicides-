@@ -1,39 +1,176 @@
-export default function FooterCredit() {
+import { useEffect, useState } from 'react'
+import { useLocation } from 'react-router-dom'
+
+
+
+function SocialBtn({
+  href,
+  icon,
+  label,
+  bg,
+}: {
+  href: string
+  icon: React.ReactNode
+  label: string
+  bg: string
+}) {
+  const [hovered, setHovered] = useState(false)
+
   return (
-    <div className="max-w-xl mx-auto px-4 py-10">
-      <div className="relative rounded-2xl p-[1.5px]"
-        style={{ background: 'linear-gradient(135deg,#f97316,#ef4444,#8b5cf6,#3b82f6)' }}>
-        <div className="rounded-2xl bg-white px-7 py-6 relative overflow-hidden">
-          <div className="absolute top-0 right-0 w-40 h-40 rounded-full opacity-5 blur-3xl"
-            style={{ background: 'radial-gradient(circle,#f97316,transparent)' }} />
-          <div className="flex flex-col sm:flex-row items-center gap-5 relative z-10">
-            <div className="w-16 h-16 rounded-full flex items-center justify-center text-3xl border-2 border-orange-200 flex-shrink-0"
-              style={{ background: 'linear-gradient(135deg,#f97316,#ef4444)' }}>
-              👨‍💻
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      onMouseEnter={() => setHovered(true)}
+      onMouseLeave={() => setHovered(false)}
+      className="group relative overflow-hidden flex items-center gap-2 px-5 py-3 rounded-2xl text-sm font-semibold transition-all duration-300"
+      style={{
+        background: hovered
+          ? `linear-gradient(135deg, ${bg}, #111827)`
+          : '#0f172a',
+        transform: hovered
+          ? 'translateY(-4px) scale(1.03)'
+          : 'translateY(0px)',
+        boxShadow: hovered
+          ? `0 15px 35px ${bg}60`
+          : '0 4px 12px rgba(0,0,0,0.25)',
+      }}
+    >
+      <div className="absolute inset-0 opacity-0 group-hover:opacity-100 bg-white/10 transition-all duration-300" />
+
+      <span className="relative z-10 text-lg">{icon}</span>
+      <span className="relative z-10 text-white">{label}</span>
+    </a>
+  )
+}
+
+export default function FooterCredit() {
+  const location = useLocation()
+
+  // Show only on homepage
+  if (location.pathname !== '/') return null
+
+  const [mounted, setMounted] = useState(false)
+
+  useEffect(() => {
+    setMounted(true)
+  }, [])
+
+  return (
+    <div className="relative max-w-5xl mx-auto px-4 py-20 overflow-hidden">
+
+      {/* Background Glow */}
+      <div className="absolute top-0 left-10 w-72 h-72 bg-orange-500/20 blur-3xl rounded-full animate-pulse" />
+      <div className="absolute bottom-0 right-10 w-72 h-72 bg-violet-500/20 blur-3xl rounded-full animate-pulse" />
+
+      {/* Main Card */}
+      <div
+        className={`relative overflow-hidden rounded-[32px] border border-white/10 backdrop-blur-2xl bg-white/5 transition-all duration-1000 ${
+          mounted
+            ? 'opacity-100 translate-y-0'
+            : 'opacity-0 translate-y-10'
+        }`}
+        style={{
+          boxShadow:
+            '0 0 80px rgba(139,92,246,0.15), 0 0 120px rgba(249,115,22,0.1)',
+        }}
+      >
+
+        {/* Top Gradient */}
+        <div className="h-1 w-full bg-gradient-to-r from-orange-500 via-red-500 to-violet-500 animate-pulse" />
+
+        {/* Grid Overlay */}
+        <div
+          className="absolute inset-0 opacity-[0.04]"
+          style={{
+            backgroundImage:
+              'linear-gradient(to right, white 1px, transparent 1px), linear-gradient(to bottom, white 1px, transparent 1px)',
+            backgroundSize: '40px 40px',
+          }}
+        />
+
+        <div className="relative z-10 p-8 sm:p-12">
+
+          {/* Main Content */}
+          <div className="flex flex-col lg:flex-row items-center gap-8">
+
+            {/* Avatar */}
+            <div className="relative">
+
+              {/* Glow */}
+              <div className="absolute inset-0 rounded-full blur-2xl bg-gradient-to-r from-orange-500 to-violet-600 opacity-60 animate-pulse scale-110" />
+
+              {/* Avatar Ring */}
+              <div className="relative p-[3px] rounded-full bg-gradient-to-r from-orange-500 via-red-500 to-violet-600">
+
+                <img
+                  src="https://github.com/PiyushLadukar.png"
+                  alt="Piyush"
+                  className="w-32 h-32 rounded-full object-cover border-4 border-[#0f172a]"
+                />
+              </div>
+
+              {/* Online Dot */}
+              <div className="absolute bottom-3 right-2 w-6 h-6 rounded-full bg-green-400 border-4 border-[#0f172a] animate-pulse" />
             </div>
-            <div className="flex-1 text-center sm:text-left">
-              <p className="text-orange-500 text-xs font-bold tracking-widest uppercase mb-1">Built by</p>
-              <h3 className="text-slate-900 text-lg font-bold mb-1.5">Piyush Ladukar</h3>
-              <p className="text-slate-500 text-sm leading-relaxed mb-4">
-                Created KrishiDrishti to bring data transparency to Maharashtra's farmer crisis — combining AI, data science, and civic-tech to amplify distressed farmers' voices.
+
+            {/* Text */}
+            <div className="flex-1 text-center lg:text-left">
+
+              <div className="flex items-center justify-center lg:justify-start gap-2 mb-3 flex-wrap">
+
+                <span className="px-3 py-1 rounded-full bg-orange-500/20 border border-orange-500/30 text-orange-400 text-xs font-bold tracking-widest uppercase">
+                  Designed & Built By
+                </span>
+
+              </div>
+
+              <h2 className="text-4xl sm:text-5xl font-black text-white mb-3 tracking-tight">
+                Piyush Ladukar
+              </h2>
+
+              <p className="text-slate-300 text-sm sm:text-base mb-5 leading-relaxed max-w-2xl">
+                Full Stack Developer · AI Engineer · Civic-Tech Builder · Data Scientist
               </p>
-              <div className="flex gap-3 justify-center sm:justify-start flex-wrap">
-                <a href="https://github.com/PiyushLadukar" target="_blank" rel="noopener noreferrer"
-                  className="flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium no-underline transition-all hover:scale-105 bg-slate-900 text-white">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
-                  GitHub
-                </a>
-                <a href="https://www.linkedin.com/in/piyushladukar" target="_blank" rel="noopener noreferrer"
-                  className="flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium no-underline transition-all hover:scale-105 bg-blue-600 text-white">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-                  LinkedIn
-                </a>
+
+              <p className="text-slate-400 leading-relaxed text-sm sm:text-base max-w-3xl">
+                Built <span className="text-orange-400 font-bold">Why Farmer Suicides?</span>{' '}
+                to transform raw government datasets into meaningful insights
+                using AI, visualization, and storytelling.
+              </p>
+
+             
+
+              {/* Buttons */}
+              <div className="flex flex-wrap gap-4 mt-8 justify-center lg:justify-start">
+
+                <SocialBtn
+                  href="https://github.com/PiyushLadukar"
+                  label="GitHub"
+                  bg="#24292e"
+                  icon="⚡"
+                />
+
+                <SocialBtn
+                  href="https://linkedin.com/in/piyushladukar"
+                  label="LinkedIn"
+                  bg="#0A66C2"
+                  icon="🚀"
+                />
+
               </div>
             </div>
           </div>
-          <p className="text-slate-300 text-xs text-center mt-5 pt-4 border-t border-slate-100">
-            KrishiDrishti v1.0 · Data: NCRB, NABARD, IMD · 2014–2023
-          </p>
+
+          {/* Bottom */}
+          <div className="mt-10 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
+
+
+            <p className="text-slate-500 text-xs text-center sm:text-right">
+              NCRB · NABARD · IMD · Maharashtra Govt Data · 2014–2023
+            </p>
+
+          </div>
         </div>
       </div>
     </div>
