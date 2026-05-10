@@ -23,7 +23,7 @@ function SocialBtn({
       rel="noopener noreferrer"
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
-      className="group relative overflow-hidden flex items-center gap-2 px-5 py-3 rounded-2xl text-sm font-semibold transition-all duration-300"
+      className="group relative overflow-hidden flex items-center gap-2 px-3 py-2 rounded-2xl text-sm font-semibold transition-all duration-300"
       style={{
         background: hovered
           ? `linear-gradient(135deg, ${bg}, #111827)`
@@ -56,7 +56,7 @@ export default function FooterCredit() {
   if (location.pathname !== '/') return null
 
   return (
-    <div className="relative max-w-5xl mx-auto px-4 py-20 overflow-hidden">
+    <div className="relative max-w-2xl mx-auto px-3 py-10 overflow-hidden">
 
       {/* Background Glow */}
       <div className="absolute top-0 left-10 w-72 h-72 bg-orange-500/20 blur-3xl rounded-full animate-pulse" />
@@ -85,10 +85,10 @@ export default function FooterCredit() {
           }}
         />
 
-        <div className="relative z-10 p-8 sm:p-12">
+        <div className="relative z-5 p-4 sm:p-5">
 
           {/* Main Content */}
-          <div className="flex flex-col lg:flex-row items-center gap-8">
+          <div className="flex flex-col lg:flex-row items-center gap-4">
 
             {/* Avatar */}
             <div className="relative">
@@ -101,7 +101,7 @@ export default function FooterCredit() {
                 <img
                   src="https://github.com/PiyushLadukar.png"
                   alt="Piyush"
-                  className="w-32 h-32 rounded-full object-cover border-4 border-[#0f172a]"
+                  className="w-20 h-20 rounded-full object-cover border-4 border-[#0f172a]"
                 />
               </div>
 
@@ -118,15 +118,15 @@ export default function FooterCredit() {
                 </span>
               </div>
 
-              <h2 className="text-4xl sm:text-5xl font-black text-black mb-3 tracking-tight">
+              <h2 className="text-2xl sm:text-3xl font-black text-black mb-3 tracking-tight">
                 Piyush Ladukar
               </h2>
 
-              <p className="text-slate-300 text-sm sm:text-base mb-5 leading-relaxed max-w-2xl">
+              <p className="text-slate-300 text-xs sm:text-sm mb-5 leading-relaxed max-w-2xl">
                 Full Stack Developer · AI Engineer · Civic-Tech Builder · Data Scientist
               </p>
 
-              <p className="text-slate-400 leading-relaxed text-sm sm:text-base max-w-3xl">
+              <p className="text-slate-400 leading-relaxed text-xs sm:text-sm max-w-3xl">
                 Built <span className="text-orange-400 font-bold">Why Farmer Suicides?</span>{' '}
                 to transform raw government datasets into meaningful insights
                 using AI, visualization, and storytelling.
@@ -138,13 +138,13 @@ export default function FooterCredit() {
                   href="https://github.com/PiyushLadukar"
                   label="GitHub"
                   bg="#bdbfc2"
-                  icon={<FiGithub size={18} />}
+                  icon={<FiGithub size={13} />}
                 />
                 <SocialBtn
                   href="https://www.linkedin.com/in/piyush-ladukar"
                   label="LinkedIn"
                   bg="#0A66C2"
-                  icon={<FaLinkedinIn size={18} />}
+                  icon={<FaLinkedinIn size={13} />}
                 />
               </div>
             </div>
