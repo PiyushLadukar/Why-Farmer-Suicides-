@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: krishidrishti-api
+    name: Why-Farmers-Sucides-?-api
     env: python
     region: singapore
     plan: free
@@ -13,7 +13,7 @@ services:
       - key: FLASK_ENV
         value: production
       - key: FRONTEND_URL
-        value: https://krishidrishti.vercel.app
+        value: https://Why-Farmers-Sucides-?.vercel.app
       - key: PORT
         value: 10000
     healthCheckPath: /api/health

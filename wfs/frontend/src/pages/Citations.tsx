@@ -36,7 +36,7 @@ export default function Citations() {
       <div className="bg-amber-50 border border-amber-200 rounded-xl p-5 mt-6">
         <h3 className="text-amber-700 text-sm font-semibold mb-2">📌 Data Disclaimer</h3>
         <p className="text-amber-700 text-xs leading-relaxed">
-          All data in KrishiDrishti is sourced from publicly available government datasets and peer-reviewed research.
+          All data in Why-Farmers-Sucides-? is sourced from publicly available government datasets and peer-reviewed research.
           District-level aggregations may differ slightly from official publications due to data cleaning and imputation.
           This platform is for educational and policy research purposes only.
         </p>

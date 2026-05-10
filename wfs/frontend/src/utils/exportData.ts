@@ -1,7 +1,7 @@
 import type { District } from '@/data/districts'
 
 /** Download districts as CSV file */
-export const exportCSV = (data: District[], filename = 'krishidrishti_data.csv') => {
+export const exportCSV = (data: District[], filename = 'Why-Farmers-Sucides-?_data.csv') => {
   const cols: (keyof District)[] = [
     'district', 'suicides', 'risk_score', 'rainfall_mm',
     'debt_avg_inr', 'crop_failure_pct', 'irrigation_pct', 'income_avg'
@@ -13,7 +13,7 @@ export const exportCSV = (data: District[], filename = 'krishidrishti_data.csv')
 }
 
 /** Download districts as JSON file */
-export const exportJSON = (data: District[], filename = 'krishidrishti_data.json') => {
+export const exportJSON = (data: District[], filename = 'Why-Farmers-Sucides-?_data.json') => {
   const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' })
   triggerDownload(blob, filename)
 }

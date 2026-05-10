@@ -1,10 +1,10 @@
 
 # ╔══════════════════════════════════════════════════════════════════════════╗
-# ║          KRISHIDRISHTI — MASTER PROJECT GUIDE (LIGHT THEME)            ║
+# ║          Why-Farmers-Sucides-? — MASTER PROJECT GUIDE (LIGHT THEME)            ║
 # ║          Read this file FIRST to understand the entire project          ║
 # ╚══════════════════════════════════════════════════════════════════════════╝
 
-## WHAT IS KRISHIDRISHTI?
+## WHAT IS Why-Farmers-Sucides-??
 An AI-powered civic-tech platform analyzing why Maharashtra accounts for 27%
 of India's farmer suicides. It uses Flask (Python) backend + React (TypeScript)
 frontend + 7 Jupyter notebooks for data science + Claude AI for live insights.
@@ -13,7 +13,7 @@ frontend + 7 Jupyter notebooks for data science + Claude AI for live insights.
 SECTION 1 ── COMPLETE FILE MAP (55 files)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-krishidrishti/
+Why-Farmers-Sucides-?/
 │
 ├── README.md                          ← Project overview + setup summary
 ├── vercel.json                        ← Vercel deploy config (frontend)
@@ -105,8 +105,8 @@ PHASE 0 — One-time setup (do once)
 ────────────────────────────────────────────
 
 Step 1 ── Unzip or clone the project
-   unzip krishidrishti.zip
-   cd krishidrishti
+   unzip Why-Farmers-Sucides-?.zip
+   cd Why-Farmers-Sucides-?
 
 Step 2 ── Set up Python virtual environment
    cd backend
@@ -171,11 +171,11 @@ Step 6 ── Terminal 1: Start Flask backend
    python app.py
 
    Expected output:
-   🌾 KrishiDrishti API starting on http://0.0.0.0:5000
+   🌾 Why-Farmers-Sucides-? API starting on http://0.0.0.0:5000
 
    Test it:
    curl http://localhost:5000/api/health
-   # → {"service":"KrishiDrishti API","status":"ok","version":"1.0.0"}
+   # → {"service":"Why-Farmers-Sucides-? API","status":"ok","version":"1.0.0"}
 
    curl http://localhost:5000/api/maharashtra | python -m json.tool | head -30
    curl "http://localhost:5000/api/search?q=yavatmal"
@@ -196,11 +196,11 @@ PHASE 3 — Deploy to production
 ────────────────────────────────────────────
 
 Step 8 ── Push to GitHub
-   cd ..  (back to krishidrishti root)
+   cd ..  (back to Why-Farmers-Sucides-? root)
    git init
    git add .
-   git commit -m "KrishiDrishti v1.0"
-   git remote add origin https://github.com/YOUR_USERNAME/krishidrishti.git
+   git commit -m "Why-Farmers-Sucides-? v1.0"
+   git remote add origin https://github.com/YOUR_USERNAME/Why-Farmers-Sucides-?.git
    git push -u origin main
 
 Step 9 ── Deploy backend to Render
@@ -212,9 +212,9 @@ Step 9 ── Deploy backend to Render
    6. Add environment variables:
       ANTHROPIC_API_KEY = your_key
       FLASK_ENV = production
-      FRONTEND_URL = https://krishidrishti.vercel.app
-   7. Deploy → note your URL (e.g. https://krishidrishti-api.onrender.com)
-   8. Test: curl https://krishidrishti-api.onrender.com/api/health
+      FRONTEND_URL = https://Why-Farmers-Sucides-?.vercel.app
+   7. Deploy → note your URL (e.g. https://Why-Farmers-Sucides-?-api.onrender.com)
+   8. Test: curl https://Why-Farmers-Sucides-?-api.onrender.com/api/health
 
 Step 10 ── Deploy frontend to Vercel
    1. Go to vercel.com → New Project → Import GitHub repo
@@ -223,13 +223,13 @@ Step 10 ── Deploy frontend to Vercel
    4. Build Command: npm run build
    5. Output Directory: dist
    6. Add environment variable:
-      VITE_API_URL = https://krishidrishti-api.onrender.com
+      VITE_API_URL = https://Why-Farmers-Sucides-?-api.onrender.com
    7. Deploy
-   8. Note your URL (e.g. https://krishidrishti.vercel.app)
+   8. Note your URL (e.g. https://Why-Farmers-Sucides-?.vercel.app)
 
 Step 11 ── Update CORS (important!)
    On Render → Environment → update:
-   FRONTEND_URL = https://krishidrishti.vercel.app
+   FRONTEND_URL = https://Why-Farmers-Sucides-?.vercel.app
    Then: Manual Deploy → Deploy latest commit
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

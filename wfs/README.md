@@ -1,4 +1,4 @@
-# 🌾 KrishiDrishti — AI-Powered Farmer Suicide Analysis Platform
+# 🌾 Why-Farmers-Sucides-? — AI-Powered Farmer Suicide Analysis Platform
 
 > **कृषि दृष्टि** | An open-source civic-tech platform analyzing why Maharashtra accounts for 27% of India's farmer suicides, using AI, NLP, ML, and interactive data visualizations.
 
@@ -29,7 +29,7 @@
 
 ## 🎯 Project Overview {#overview}
 
-KrishiDrishti is a full-stack data science + civic-tech platform that investigates the root causes of farmer suicides in Maharashtra, India. The platform combines:
+Why-Farmers-Sucides-? is a full-stack data science + civic-tech platform that investigates the root causes of farmer suicides in Maharashtra, India. The platform combines:
 
 - **Statistical analysis** of NCRB data (2014–2023)
 - **ML clustering** to identify high-risk districts
@@ -82,7 +82,7 @@ Maharashtra context: 2,942 farmer suicides in 2022 — 27% of India's total, des
 ## 📂 Project Structure {#project-structure}
 
 ```
-krishidrishti/
+Why-Farmers-Sucides-?/
 ├── frontend/                    # React + Vite app
 │   ├── src/
 │   │   ├── pages/
@@ -179,8 +179,8 @@ krishidrishti/
 - Git
 
 ```bash
-git clone https://github.com/PiyushLadukar/krishidrishti.git
-cd krishidrishti
+git clone https://github.com/PiyushLadukar/Why-Farmers-Sucides-?.git
+cd Why-Farmers-Sucides-?
 ```
 
 ---

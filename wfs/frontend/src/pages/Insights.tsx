@@ -51,7 +51,7 @@ export default function Insights() {
         method:'POST', headers:{'Content-Type':'application/json'},
         body: JSON.stringify({
           model:'claude-sonnet-4-20250514', max_tokens:800,
-          system:`You are KrishiDrishti's analyst for Maharashtra farmer suicides. Key facts: 2,942 suicides in 2022 (27% national), top districts Yavatmal(398) Amravati(412) Beed(243) Nanded(276), debt correlation r=0.87, irrigation only 18.3% vs 47% national. Answer with data, empathy and policy suggestions. Max 250 words.`,
+          system:`You are Why-Farmers-Sucides-?'s analyst for Maharashtra farmer suicides. Key facts: 2,942 suicides in 2022 (27% national), top districts Yavatmal(398) Amravati(412) Beed(243) Nanded(276), debt correlation r=0.87, irrigation only 18.3% vs 47% national. Answer with data, empathy and policy suggestions. Max 250 words.`,
           messages:[{role:'user',content:q}]
         })
       })
@@ -68,7 +68,7 @@ export default function Insights() {
 
       {/* AI Chat */}
       <div className="card mb-7">
-        <h3 className="text-slate-900 font-semibold mb-1">🤖 Ask KrishiDrishti AI</h3>
+        <h3 className="text-slate-900 font-semibold mb-1">🤖 Ask Why-Farmers-Sucides-? AI</h3>
         <p className="text-slate-400 text-xs mb-3">Ask anything about Maharashtra's farmer crisis</p>
         <div className="flex gap-2 mb-3">
           <input value={question} onChange={e=>setQuestion(e.target.value)}

@@ -1,5 +1,5 @@
 """
-KrishiDrishti Backend — Flask API
+Why-Farmers-Sucides-? Backend — Flask API
 Entry point for all API routes.
 Run: python app.py
 """
@@ -22,7 +22,7 @@ app = Flask(__name__)
 allowed_origins = [
     "http://localhost:5173",
     "http://localhost:3000",
-    os.getenv("FRONTEND_URL", "https://krishidrishti.vercel.app"),
+    os.getenv("FRONTEND_URL", "https://Why-Farmers-Sucides-?.vercel.app"),
 ]
 CORS(app, resources={r"/api/*": {"origins": allowed_origins}})
 
@@ -35,13 +35,13 @@ app.register_blueprint(search_bp,      url_prefix="/api")
 
 @app.route("/api/health")
 def health():
-    return jsonify({"status": "ok", "service": "KrishiDrishti API", "version": "1.0.0"})
+    return jsonify({"status": "ok", "service": "Why-Farmers-Sucides-? API", "version": "1.0.0"})
 
 
 @app.route("/")
 def root():
     return jsonify({
-        "name": "KrishiDrishti API",
+        "name": "Why-Farmers-Sucides-? API",
         "description": "AI-powered farmer suicide analysis for Maharashtra",
         "endpoints": [
             "/api/health",
@@ -69,7 +69,7 @@ def server_error(e):
 if __name__ == "__main__":
     port = int(os.getenv("PORT", 5000))
     debug = os.getenv("FLASK_ENV", "development") == "development"
-    print(f"\n🌾 KrishiDrishti API starting on http://0.0.0.0:{port}")
+    print(f"\n🌾 Why-Farmers-Sucides-? API starting on http://0.0.0.0:{port}")
     print(f"   Debug: {debug}")
     print(f"   Allowed origins: {allowed_origins}\n")
     app.run(host="0.0.0.0", port=port, debug=debug)

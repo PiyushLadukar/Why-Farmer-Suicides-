@@ -136,7 +136,7 @@ def ask_ai():
     top5 = sorted(DISTRICTS, key=lambda d: d.get("suicides", 0), reverse=True)[:5]
     top5_str = ", ".join(f"{d['district']} ({d['suicides']})" for d in top5)
 
-    system_prompt = f"""You are KrishiDrishti's AI analyst — an expert on Maharashtra's farmer suicide crisis.
+    system_prompt = f"""You are Why-Farmers-Sucides-?'s AI analyst — an expert on Maharashtra's farmer suicide crisis.
 
 Live Data Context (2022):
 - Maharashtra: 2,942 farmer suicides (27% of India's total)
