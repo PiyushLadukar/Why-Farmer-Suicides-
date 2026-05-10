@@ -125,7 +125,7 @@ export default function Home() {
             className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 leading-tight tracking-tight mb-6"
             style={{ animation: 'fadeSlide 0.7s ease-out 0.1s both' }}
           >
-            Why Do India's{' '}
+            Why Do Maharashtra's{' '}
             <span className="relative inline-block">
               <span className="text-orange-500">Farmers</span>
               <svg className="absolute -bottom-1 left-0 w-full" viewBox="0 0 200 8" fill="none">
